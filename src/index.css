@@ -1,0 +1,116 @@
+*{
+  margin:0px;
+  padding:0px;
+  box-sizing: border-box;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color:#fff;
+}
+
+html,body{
+  height: 100%;
+  width:100%;
+}
+body{
+  background-color: #111;
+}
+
+.parent{
+ height: 100%;
+ width: 100%;
+ padding: 30px;
+ display: flex;
+ flex-wrap: wrap;
+ 
+}
+.card{
+  font-family: Arial, Helvetica, sans-serif;
+   width:300px;
+  height:350px;
+  border:1px solid rgb(219, 218, 218);
+  border-radius: 20px;
+  padding: 30px;
+  margin: 30px;
+  background-color: #242424;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.top{
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.top img {
+    display: block;
+  width: 50px;
+  height: 50px;
+  padding: 5px;
+  object-fit: contain;
+  border-radius: 50%;
+  border: 1px solid #fff;
+  background: #fff;
+}
+
+.top button{
+  height: 30px;
+  width: 45px;
+  background-color: #7c3aed;
+  border:none;
+  border-radius: 8px;
+  margin-top: 0px;
+  font-size: 14px;
+
+}
+
+.center{
+  margin: 5px;
+  padding: 5px;
+  margin-bottom:40px;
+
+
+}
+
+.center h2{
+ font-size: 17px;
+}
+.center span{
+  font-size:12px;
+}
+.center h1{
+ font-size: 22px;
+}
+
+.center div{
+  display: flex;
+  gap: 5px;
+}
+
+.center h4{
+  font-size: 12px;
+  padding: 5px;
+  border-radius: 5px;
+  background-color:  #7c3aed;
+}
+
+.bottom h5{
+  font-size: 12px;
+}
+
+.bottom{
+ display:flex;
+  justify-content: space-between;
+  margin-bottom: 0px;
+}
+
+.bottom button{
+  padding: 5px;
+
+  height: 30px;
+  width: 90px;
+  background-color: #7c3aed;
+  border:none;
+  border-radius: 8px;
+  font-size: 17px;
+}
